@@ -41,10 +41,10 @@ class Car extends Vehicle {
     }
 }
 class Motorcycle extends Vehicle {
-    
+    private cylinders: number;
 
-    constructor(brand: string, year: number, wheel: number, ) {
+    constructor(brand: string, year: number, wheel: number, cylinders: number) {
         super(brand, year, wheel);
-        this.doors = doors;
+        this.cylinders = cylinders;
     }
 }   
