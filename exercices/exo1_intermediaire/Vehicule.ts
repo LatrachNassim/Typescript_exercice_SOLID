@@ -8,10 +8,19 @@ interface Maintainable {
 class Vehicle implements Maintainable {
     brand: string;
     year: number;
-    mileage: string;
+    mileage: number;
     wheel: number;
     maintenancecost: number;
     maintenancedate: Date;
+
+    constructor(brand: string, year: number, wheel: number) {
+        this.brand = brand;
+        this.year = year;
+        this.mileage = 0;
+        this.wheel = wheel;
+        
+    }
+
 
     getMaintenanceCost(): number {
         return this.maintenancecost;
@@ -24,9 +33,18 @@ class Vehicle implements Maintainable {
 
 // Classes dérivées
 class Car extends Vehicle {
-    // Spécificités des voitures
-}
+    private doors: number;
 
-class Motorcycle extends Vehicle {
-    // Spécificités des motos
+    constructor(brand: string, year: number, wheel: number, doors: number) {
+        super(brand, year, wheel);
+        this.doors = doors;
+    }
 }
+class Motorcycle extends Vehicle {
+    
+
+    constructor(brand: string, year: number, wheel: number, ) {
+        super(brand, year, wheel);
+        this.doors = doors;
+    }
+}   
